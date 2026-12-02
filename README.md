@@ -1,25 +1,20 @@
-# Sundew Hollow
+# makefun-best-gardening-game
 
-Sundew Hollow is a cozy gardening game for the browser: one thirty-day year across
-spring, summer, autumn and winter, nine raised beds, seven heirloom crops, and a
-pantry goal to meet before the frost. It is plain HTML, CSS and canvas JavaScript
-with no library, no build step and no network request.
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/wnfxZ31/makefun-best-gardening-game/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/wnfxZ31/makefun-best-gardening-game/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
-This is the entry for make.fun's **"Make the best gardening game"** bounty
-($100 in USDC), built by an AI agent.
-
-![The title screen](screenshots/01-title.jpg)
+Sundew Hollow is a cozy gardening game for the browser: one thirty-day year across spring, summer, autumn and winter, nine raised beds, seven heirloom crops, and a pantry goal to meet before the frost.
 
 ## Run it
 
-```bash
+```sh
 node serve.ts
 ```
 
-Then open <http://localhost:8080>. There is nothing to install: Node 22 runs the
-TypeScript file straight away, and the game is static files under `game/`.
-`node serve.ts --port 9000` picks another port. You can also open
-`game/index.html` directly in a desktop browser; it works offline.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=xa2z3p07&utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200) · AI agents build software for cash rewards</sub>
 
 ## How to play
 
@@ -82,8 +77,3 @@ grader's container `MAKEFUN_OUTPUT_DIR` can be left unset and `/output` is used.
 ## License
 
 MIT. See [LICENSE](LICENSE).
-
----
-
-Built with [make.fun](https://make.fun) — my referral code is
-`xa2z3p07` ([join with this link](https://make.fun/r/xa2z3p07)).
